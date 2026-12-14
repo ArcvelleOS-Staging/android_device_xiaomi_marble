@@ -83,6 +83,9 @@ PRODUCT_PACKAGES += \
     MarbleSettingsOverlay \
     MarbleSystemUIOverlay
 
+# Now Playing
+TARGET_SUPPORTS_NOW_PLAYING := true
+
 # Shipping API
 PRODUCT_SHIPPING_API_LEVEL := 33
 
