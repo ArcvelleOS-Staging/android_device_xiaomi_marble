@@ -66,6 +66,7 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_PACKAGES += \
     AOSPAMarbleFrameworksOverlay \
     MarbleApertureOverlay \
+    MarbleAptxAlsOverlay \
     MarbleCNSettingsOverlay \
     MarbleCNSettingsProviderOverlay \
     MarbleCNWifiOverlay \
