@@ -84,6 +84,10 @@ PRODUCT_PACKAGES += \
     MarbleSettingsOverlay \
     MarbleSystemUIOverlay
 
+# Power
+# The vendor image exposes QSPM directly, without SnapdragonServices.
+PRODUCT_SYSTEM_PROPERTIES += ro.activity_trigger.enable=false
+
 # Shipping API
 PRODUCT_SHIPPING_API_LEVEL := 33
 
