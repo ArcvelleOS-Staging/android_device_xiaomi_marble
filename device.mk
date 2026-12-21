@@ -24,10 +24,10 @@ $(foreach did, 4630946370515662721 4630946370515662722 4630946480857061761 46309
     $(LOCAL_PATH)/configs/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_$(did).xml)
 
 PRODUCT_VENDOR_PROPERTIES += \
+    debug.sf.defer_refresh_rate_when_off=1 \
     vendor.display.enable_fp_monitor=1 \
     vendor.display.enable_hist_intr=1 \
-    vendor.display.idle_time=0 \
-    vendor.display.override_doze_mode=1
+    vendor.display.idle_time=0
 
 # Dolby
 PRODUCT_COPY_FILES += \
