@@ -60,6 +60,7 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.ims.*',
         'vendor.qti.latency*',
         'vendor.xiaomi.hardware.campostproc@1.0',
+        'vendor.xiaomi.hardware.displayfeature@1.0',
     ): lib_fixup_vendor_suffix,
     'libwpa_client': lib_fixup_remove,
 }
@@ -81,6 +82,12 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libmiBrightness.so',
         'vendor/lib64/soundfx/libmisoundfx.so',
     ): blob_fixup().replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v33.so'),
+    'vendor/bin/hw/vendor.qti.hardware.display.composer-service': blob_fixup()
+        .remove_needed('libutils.so')
+        .add_needed('libutils-v32.so')
+        .add_needed('libutils-shim.so')
+        .replace_needed('android.hardware.common-V2-ndk_platform.so', 'android.hardware.common-V2-ndk.so')
+        .replace_needed('vendor.qti.hardware.display.config-V5-ndk_platform.so', 'vendor.qti.hardware.display.config-V5-ndk.so'),
     'vendor/etc/libnfc-nxp.conf': blob_fixup()
         .regex_replace('DEVICE_HOST_WHITE_LIST', 'DEVICE_HOST_ALLOW_LIST'),
     (
