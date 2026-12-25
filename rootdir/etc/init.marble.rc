@@ -28,3 +28,12 @@ on property:ro.boot.product.hardware.sku=marble
     enable vendor.nfc_hal_service
     enable secureelement-hal_1_2
     enable qti_esepowermanager_service_1_1
+
+# batterysecret runs as system. These class attributes have no device uevent.
+on boot
+    chown system system /sys/class/qcom-battery/authentic
+    chown system system /sys/class/qcom-battery/pd_verifed
+    chown system system /sys/class/qcom-battery/request_vdm_cmd
+    chown system system /sys/class/qcom-battery/verify_digest
+    chown system system /sys/class/qcom-battery/verify_process
+    chown system system /sys/class/qcom-battery/verify_slave_flag
