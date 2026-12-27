@@ -64,7 +64,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    AOSPAMarbleFrameworksOverlay \
+    ArcvelleMarbleFrameworksOverlay \
     MarbleApertureOverlay \
     MarbleAptxAlsOverlay \
     MarbleCNSettingsOverlay \
